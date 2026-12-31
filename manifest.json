@@ -1,0 +1,18 @@
+{
+  "name": "Solis Bay — Open World City Sandbox",
+  "short_name": "Solis Bay",
+  "description": "Sunlit top-down open-world city game with drivable cars, drifting, NPCs, missions, and Day/Sunset/Night cycle.",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0e1726",
+  "theme_color": "#f59e0b",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
